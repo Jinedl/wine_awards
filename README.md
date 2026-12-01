@@ -1,3 +1,5 @@
+> **Исторический репозиторий / Historical repository.** Проект включён в объединённое портфолио [Data Science & Applied Analytics](https://github.com/Jinedl/DataScience/tree/main/applied/wine-awards). Исходная история и материалы сохранены здесь.
+
 # WineAwardsApp
 
 ## EN
